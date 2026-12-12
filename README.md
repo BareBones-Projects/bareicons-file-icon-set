@@ -7,6 +7,8 @@ Description: Release overview and installation guide for the folded-paper BareBo
 
 41 SVG masters and 41 transparent 512px PNGs.  
 
+![image](assets/preview-all.png)
+
 ## Install (Arch Linux / Linux)
 
 Python 3.11+ required; no third-party runtime dependencies or sudo. Extract the ZIP, open its root directory and run:
