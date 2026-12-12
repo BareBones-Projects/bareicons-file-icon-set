@@ -1,0 +1,213 @@
+{
+  "copyright": "© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.",
+  "assets": [
+    {
+      "svg": "svg/icon-file.svg",
+      "extension": "",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-txt.svg",
+      "extension": "TXT",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-pdf.svg",
+      "extension": "PDF",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-jpg.svg",
+      "extension": "JPG",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-png.svg",
+      "extension": "PNG",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-zip.svg",
+      "extension": "ZIP",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-fig.svg",
+      "extension": "FIG",
+      "group": "reference"
+    },
+    {
+      "svg": "svg/icon-file-barebones.svg",
+      "extension": "",
+      "group": "reference",
+      "source": "brand/BareBones_Skull_GEO_logo2.svg"
+    },
+    {
+      "svg": "svg/icon-file-2.svg",
+      "extension": "",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-dmg.svg",
+      "extension": "DMG",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-md.svg",
+      "extension": "MD",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-doc.svg",
+      "extension": "DOC",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-docx.svg",
+      "extension": "DOCX",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-xls.svg",
+      "extension": "XLS",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-xlsx.svg",
+      "extension": "XLSX",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-csv.svg",
+      "extension": "CSV",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-ppt.svg",
+      "extension": "PPT",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-pptx.svg",
+      "extension": "PPTX",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-svg.svg",
+      "extension": "SVG",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-webp.svg",
+      "extension": "WEBP",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-gif.svg",
+      "extension": "GIF",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-mp3.svg",
+      "extension": "MP3",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-wav.svg",
+      "extension": "WAV",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-flac.svg",
+      "extension": "FLAC",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-mp4.svg",
+      "extension": "MP4",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-mov.svg",
+      "extension": "MOV",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-mkv.svg",
+      "extension": "MKV",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-tar.svg",
+      "extension": "TAR",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-gz.svg",
+      "extension": "GZ",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-7z.svg",
+      "extension": "7Z",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-json.svg",
+      "extension": "JSON",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-yaml.svg",
+      "extension": "YAML",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-xml.svg",
+      "extension": "XML",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-html.svg",
+      "extension": "HTML",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-css.svg",
+      "extension": "CSS",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-js.svg",
+      "extension": "JS",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-ts.svg",
+      "extension": "TS",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-sh.svg",
+      "extension": "SH",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-psd.svg",
+      "extension": "PSD",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-ai.svg",
+      "extension": "AI",
+      "group": "standard-extension"
+    },
+    {
+      "svg": "svg/icon-file-iso.svg",
+      "extension": "ISO",
+      "group": "standard-extension"
+    }
+  ],
+  "name": "BareIcon³ - File Icon Set",
+  "version": "0.4.1"
+}
