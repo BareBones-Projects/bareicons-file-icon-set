@@ -1,8 +1,7 @@
+![BareIcon release title](docs/title.png)
 # BareIcon³ - File Icon Set | v0.4.1
 
 Description: Release overview and installation guide for the folded-paper BareBones icons.
-
-![BareIcon release title](docs/title.png)
 
 **BAREBONES PROJECTS®** · `CULTURE BY CONCEPT`
 
